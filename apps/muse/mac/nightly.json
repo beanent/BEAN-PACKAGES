@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.252",
+ "version": "1.1.253",
  "date": "2026.12.03",
- "notes": "새 기능\n• 음정 보정에 [멜로딕] · [폴리포닉] 탭이 생겼습니다. 폴리포닉 탭에서는 노트 음높이 옮기기, 트랙 전체 박자 맞추기, 다시 분석, 전체 초기화, 되돌리기를 쓸 수 있습니다.\n• 음정 보정에서 노트를 잠깐 누르고 있으면 그 노트 소리를 미리 들을 수 있습니다. 두 탭 모두 되고, 설정에서 끌 수 있습니다.\n\n고친 것\n• 믹서 아래 트랙 이름 칸 사이에 구분선이 없어 같은 색 트랙 이름이 한 칸처럼 붙어 보이던 것을 고쳤습니다.\n• 커뮤니티 관리자 안내 줄에 테두리가 겹쳐 두 겹으로 보이던 것을 고쳤습니다.",
+ "notes": "고친 것\n• 음정 보정 멜로딕에서 분석이 끝나도 노트가 보이지 않아 검출이 안 된 것처럼 보이던 것을 고쳤습니다. 이제 분석하면 찾은 노트가 바로 옅은 상자로 보입니다.\n• 음정 보정을 열면 세로 보기가 노래가 없는 낮은 음역에 머물던 것을 고쳤습니다. 이제 분석이 끝나면 노래가 있는 음역으로 맞춰집니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=985230",
- "pkg_size": 63457715,
- "pkg_sha256": "28620bedc7a3419fc0eb6ccf0f4c80a0f4dd01df85c59203f25114ba993df6f4",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=985408",
+ "pkg_size": 63457779,
+ "pkg_sha256": "94cf7f27d26083d0d4a053d07944ba4bfbb1b25d5f9fc0f664b1dae7d2f4f78a",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.252/BEAN-MUSE-MAC-v1.1.252.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.253/BEAN-MUSE-MAC-v1.1.253.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
