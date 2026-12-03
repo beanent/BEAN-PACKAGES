@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.251",
+ "version": "1.1.252",
  "date": "2026.12.03",
- "notes": "고친 것\n• 음정 보정 [레퍼런스]를 적용했다가 되돌리면 리전이 적용하기 전과 똑같이 돌아옵니다.\n• 반주가 섞인 원곡을 레퍼런스로 쓸 때 음을 두 옥타브 위나 아래로 잘못 잡던 것을 고쳤습니다.\n• 여러 트랙 보기에서 편집할 트랙을 바꾸면 앞 트랙의 레퍼런스 곡선이 남지 않습니다. 레퍼런스 곡선이 한두 옥타브 아래에 계단 모양으로 그려지던 것도 고쳤습니다.\n• 내 녹음의 쉼이 레퍼런스보다 짧을 때 노트 끝이 조금 어긋나던 것을 맞췄습니다.\n• 보컬만 분리한 레퍼런스에서 노트가 조금 일찍 시작하고 늦게 끝나던 것을 고쳤습니다.\n\n바뀐 것\n• '폴리포닉으로 다시 분석'을 하는 동안 진행 정도가 보이고, 도중에 취소할 수 있습니다.",
+ "notes": "새 기능\n• 음정 보정에 [멜로딕] · [폴리포닉] 탭이 생겼습니다. 폴리포닉 탭에서는 노트 음높이 옮기기, 트랙 전체 박자 맞추기, 다시 분석, 전체 초기화, 되돌리기를 쓸 수 있습니다.\n• 음정 보정에서 노트를 잠깐 누르고 있으면 그 노트 소리를 미리 들을 수 있습니다. 두 탭 모두 되고, 설정에서 끌 수 있습니다.\n\n고친 것\n• 믹서 아래 트랙 이름 칸 사이에 구분선이 없어 같은 색 트랙 이름이 한 칸처럼 붙어 보이던 것을 고쳤습니다.\n• 커뮤니티 관리자 안내 줄에 테두리가 겹쳐 두 겹으로 보이던 것을 고쳤습니다.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=985087",
- "pkg_size": 63439988,
- "pkg_sha256": "1e3b8937c94df4f8e3310b4c3ed94a2b00cb94b2e247cdab61609c7eb18fc720",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=985230",
+ "pkg_size": 63457715,
+ "pkg_sha256": "28620bedc7a3419fc0eb6ccf0f4c80a0f4dd01df85c59203f25114ba993df6f4",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.251/BEAN-MUSE-MAC-v1.1.251.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.252/BEAN-MUSE-MAC-v1.1.252.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
