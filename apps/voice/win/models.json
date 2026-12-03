@@ -2,7 +2,7 @@
  "format": "bean-app-models-v1",
  "app": "voice",
  "os": "win",
- "app_version": "0.4.142",
+ "app_version": "0.4.146",
  "source": "BeanVoice 01eac97 Source/Core/VocalIsolate.cpp",
  "base": "Application Support",
  "files": [
