@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.255",
+ "version": "1.1.256",
  "date": "2026.12.04",
- "notes": "새 기능\n• 음정 보정 [트랙] 목록에서 눈 아이콘으로 트랙마다 보이기 · 숨기기를 정할 수 있습니다. 함께 보이는 다른 트랙의 노트는 그 트랙 색으로 옅게 겹쳐 보이고, 고른 트랙의 노트는 원래 노트 색으로 보입니다. 트랙마다 보이기 설정이 저장됩니다.\n\n바뀐 것\n• 음정 보정에서 노트를 그리거나 고치는 동안에는 소리가 나지 않습니다. 노트 소리는 이미 있는 노트를 꾹 누를 때만 미리 들을 수 있습니다.\n• 검출 노트를 덩어리로 그리던 표시를 걷었습니다. 원본 음정은 곡 전체를 줄여 볼 때도 끊기지 않는 한 줄로 보입니다.",
+ "notes": "바뀐 것\n• 음정 보정에서 노트를 꾹 누르고 있으면 그 트랙만 솔로로, 노트 앞뒤를 조금 넉넉히 잡아 되풀이해 들려줍니다. 소리 크기는 그 트랙을 솔로로 재생할 때와 같고, 손을 떼면 바로 멈춥니다.\n• 노트를 움직이지 않고 0.35초 넘게 누르고 있을 때만 소리가 납니다. 노트를 끌어 옮기거나 길이를 바꾸는 동안에는 소리가 나지 않습니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=985693",
- "pkg_size": 63472633,
- "pkg_sha256": "e877a90e3e397c938f6357245293ecb854df5f6899d6f1228541a038f98e59c6",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=986127",
+ "pkg_size": 63497887,
+ "pkg_sha256": "4d29b48d6b1915376fe212bebfed4edcc8853c3156ccf99979650105499b7f8f",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.255/BEAN-MUSE-MAC-v1.1.255.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.256/BEAN-MUSE-MAC-v1.1.256.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
