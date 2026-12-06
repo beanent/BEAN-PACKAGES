@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.259",
- "date": "2026.12.05",
- "notes": "바뀐 것\n• 음정 보정 화면의 트랙 목록과 피아노롤 사이 경계선을 잡고 좌우로 끌면 트랙 목록 폭을 바꿀 수 있습니다. 바꾼 폭은 다음에 열어도 그대로입니다.\n• 트랙 목록의 기본 폭을 예전의 2/3로 줄였습니다. 긴 트랙 이름은 끝이 …로 줄어듭니다.\n\n고친 것\n• 한 트랙에서 폴리포닉 분석을 시작하고 끝나기 전에 다른 트랙으로 넘어가면 분석 결과가 버려지고 '분석 중' 표시가 새 트랙에 남던 것을 고쳤습니다. 이제 분석은 뒤에서 끝까지 돌아 그 트랙에만 들어가고, 여러 트랙에 잇달아 걸어도 차례로 끝납니다.",
+ "version": "1.1.260",
+ "date": "2026.12.06",
+ "notes": "고친 것\n• BEAN PROTUNE을 새로 걸었을 때(처음 걸 때, 뗐다가 다시 걸 때, 다른 튠 플러그인에서 바꿔 걸 때) 예전에 만든 노트가 말없이 되살아나 소리가 바뀌던 것을 고쳤습니다. 이제 노트와 선 없이 원본 소리 그대로 시작합니다. 예전 노트는 지워지지 않고, 되돌리기를 한 번 하면 그대로 돌아옵니다.\n• [재분석]을 누르면 노트 · 선 · 박자 보정을 비우고 새로 시작합니다. 고른 리전만 다시 분석하면 그 리전의 노트만 비웁니다. 되돌리기를 한 번 하면 그대로 돌아옵니다.\n• 폴리포닉 분석에서 옥타브 위 음이 짧게 조각나거나, 실제로 없는 배음이 노트로 잡히던 것을 줄였습니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=987832",
- "pkg_size": 63643775,
- "pkg_sha256": "73625a7f5efe7587b3febc5333f2ff49a1102ad6794cae7d65acbcfe71c980c7",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=988289",
+ "pkg_size": 63699029,
+ "pkg_sha256": "3873c9bdfd1b478a1375439d8aab3c7890f5233711acb473ff7a4331e86ee525",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.259/BEAN-MUSE-MAC-v1.1.259.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.260/BEAN-MUSE-MAC-v1.1.260.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
