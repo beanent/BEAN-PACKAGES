@@ -2,8 +2,8 @@
  "format": "bean-app-models-v1",
  "app": "photo",
  "os": "mac",
- "app_version": "0.1.72",
- "source": "BeanPhoto 4097ac6 Source/Retouch/PhotoModels.cpp",
+ "app_version": "0.1.73",
+ "source": "BeanPhoto 7194701 Source/Retouch/PhotoModels.cpp",
  "base": "Application Support",
  "files": [
   {
