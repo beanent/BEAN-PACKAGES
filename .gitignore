@@ -1,0 +1,9 @@
+
+# 비밀 꼴 — 키 · 인증서 · 환경 값은 깃에 넣지 않는다(관제 12-08)
+.env
+*.pem
+*.pfx
+*.p12
+*.jks
+*.keystore
+key.properties
