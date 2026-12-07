@@ -3,9 +3,9 @@
  "app": "station",
  "version": "1.0.82",
  "date": "2026.12.08",
- "notes": "새로 된 것",
+ "notes": "새로 된 것\n• 이제 빈스테이션에서 앱을 업데이트할 때 설치 창이 뜨지 않고, 관리자 권한을 묻는 창도 뜨지 않아요. 진행률이 100%가 되면 업데이트가 끝난 거예요.\n• 업데이트하려는 앱이 켜져 있어도 끄라고 하지 않아요. 새 판을 받아 두었다가 그 앱을 끄는 순간 깔아 두니, 다시 켜면 새 판으로 열려요.\n• 관리자 권한은 이번 판을 처음 깔 때 한 번만 물어요.",
  "channel": "nightly",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991241",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991242",
  "exe_size": 20798840,
  "exe_sha256": "7ead950082df87456fd51bbd146948ec13d943584e6efb8cb8feda834eb75b51",
  "exe_mirrors": [
