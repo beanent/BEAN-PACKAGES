@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "photo",
- "version": "0.1.70",
- "date": "2026.11.29",
- "notes": "고친 것\n• 어두운 RAW 사진을 조절에서 밝게 한 뒤 메이크업을 걸면 입술이 형광 분홍으로 뜨고 눈두덩에 하얀 띠가 생기던 것을 고쳤습니다. 이제 메이크업은 조절을 건 밝기에서 피부와 같은 빛으로 섞여, 밝게 찍은 사진과 같은 색으로 보입니다.\n• 어두운 사진에서 잔머리 정리 · 매끈한 머리 · 부스스함 정리 · 색 고르게 · 반사 같은 머리 옵션이 거의 먹지 않거나 엉뚱하게 걸리던 것을 고쳤습니다. 얼굴 · 머리 찾기도 조절을 건 밝기에서 해, 어두운 사진에서 머리 자리를 놓치지 않습니다.\n• 조절을 그대로 둔 어두운 사진에서도 메이크업이 어두운 조명에 맞게 섞입니다.",
+ "version": "0.1.71",
+ "date": "2026.12.07",
+ "notes": "바뀐 것\n• 편집 화면에서 마우스 휠만 돌려도 마우스 아래 자리를 기준으로 사진이 확대 · 축소됩니다. 트랙패드 쓸기 · Shift+휠은 예전처럼 사진을 옮기고, 핀치 확대도 그대로입니다.\n\n고친 것\n• 얼굴 축소 같은 얼굴형 슬라이더를 끄는 동안에는 미리보기에 보이다가, 손을 놓는 순간 값이 있는데도 덜 걸리거나 사라지던 것을 고쳤습니다.\n• 사람을 골라 따로 고친 얼굴이 있으면 얼굴 라인 보정 · 얼굴 축소 같은 얼굴형 값이 아예 적용되지 않던 것을 고쳤습니다.\n• 입술 볼륨 · 이중턱 · 턱선 · 눈썹 화장 · 홍채 자리 · 옷 주름 · 쇄골 · 배경 정리 같은 칸에서, 끄는 동안 보이는 그림과 손을 놓은 뒤 그림이 다르던 것을 맞췄습니다.\n• 몸 탭 복근 · 쇄골이 끄는 동안에도 보이고, 몸통이 보이지 않는 사진에서 복근이 얼굴 · 목에 그려지지 않습니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=980437",
- "pkg_size": 80067175,
- "pkg_sha256": "27639e25d465d25e2841b3c6ce2561981083f162acf0d1c2abfae4446f7a524a",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=989564",
+ "pkg_size": 80120866,
+ "pkg_sha256": "7d1bd9abbdd6d28b33e1f55c924cddd4a5bd8da43c73782c032720547845f3a7",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-mac-v0.1.70/BEAN-PHOTO-MAC-v0.1.70.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-mac-v0.1.71/BEAN-PHOTO-MAC-v0.1.71.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
