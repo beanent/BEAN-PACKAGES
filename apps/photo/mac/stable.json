@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "photo",
- "version": "0.1.73",
- "date": "2026.12.08",
- "notes": "고친 것\n• 체형 보정 뒤 배경 줄무늬 · 옛 손가락 자국을 메웠습니다. 몸이 비켜 간 자리에 남던 매끈한 회색 막 · 물결 · 줄무늬 · 옛 손가락 윤곽을 둘레 바닥 결(자갈 · 아스팔트 등)로 메웁니다.\n• 체형 · 얼굴형 보정을 하면 사람 둘레의 문틀 · 벽 · 선반 같은 배경이 사람과 같이 끌려 휘던 것을 줄였습니다.",
+ "version": "0.1.74",
+ "date": "2026.12.09",
+ "notes": "고친 것\n• 체형 보정에서 '배경 왜곡 최소화'를 켜면 사람 둘레 배경이 깨지던 것을 고쳤습니다. 손가락이 손에서 떨어져 옛 자리에 남거나, 옷 가장자리가 찢기거나, 머리 위 하늘에 네모난 경계가 생기고 잔머리가 잘리던 자리가 이제 사람과 함께 자연스럽게 옮겨집니다. 사람에서 먼 배경과 배경의 곧은 선은 그대로 지킵니다.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991247",
- "pkg_size": 80146479,
- "pkg_sha256": "75e21e710d1c18bb6f7b7e95a4498f8803469f58781f187e7aca60322c8b6627",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991961",
+ "pkg_size": 80149760,
+ "pkg_sha256": "ccda9f27abcbfd01fb86dba51e3e7779e839108f45f2f584d0fd521eaf9c7675",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-mac-v0.1.73/BEAN-PHOTO-MAC-v0.1.73.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-mac-v0.1.74/BEAN-PHOTO-MAC-v0.1.74.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
