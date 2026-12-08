@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "talk",
- "version": "0.1.208",
- "date": "2026.11.19",
- "notes": "새로 생긴 것\n• 바깥에서 빈톡을 여는 주소가 생겼습니다. 홈페이지나 다른 앱에서 빈톡 주소(beantalk://open)를 누르면 빈톡이 켜지거나, 켜져 있으면 그 창이 앞으로 나옵니다.\n• 대화방 주소(beantalk://room/방 번호)를 누르면 그 대화방이 바로 열립니다. 로그인 전이면 로그인한 뒤에 열립니다.\n• 사람 주소(beantalk://user/회원 번호)를 누르면 그 사람과의 1:1 대화방이 열립니다. 처음이면 새로 만들어집니다.\n• 1:1 대화방은 두 사람에게만 보이고 두 사람만 들어갈 수 있습니다. 방 이름은 상대의 별명으로 보이고, 방 목록에 사람 표시가 붙습니다.\n\n바뀐 것\n• 로그인 화면이 가운데 카드 모양으로 새로 꾸며졌습니다. 창을 좁히면 아래 줄 항목이 깔끔하게 두 줄로 나뉩니다.",
+ "version": "0.1.210",
+ "date": "2026.12.04",
+ "notes": "개발 내역 0.1.210\n\n커밋 (mac-v0.1.209..HEAD, 23개)\n\n• ecac649 넘김 문서: 아이폰 webhost 첫 실행 끊김을 '다음 일'로 — 새로 켠 기기 첫 실행 받기 단계 끊김 9번 중 3번, 크래시 없음(관제 11-25) (플랫폼: iOS)(check1125) (파일 1)\n• 77c1fd2 넘김 문서 docs/handoff_check1125.md — 맥북 할 일(main 빨리 감기 · pkg 서명 · 공증 · Nightly 발행 · TestFlight) (플랫폼: 공통)(check1125) (파일 1)\n• c0d1ae3 판 번호: 맥 0.1.210 · 아이폰 1.0.55 (Nightly) · 맥 판 내역 0.1.210 (플랫폼: 맥 | iOS)(check1125) (파일 3)\n• df2bf09 아이폰 컴파일 검사 scripts/ios_compile_check.sh — 맥 전용 코드가 아이폰 빌드에 섞이면 바로 실패 · 검사 목록에 넣음 (플랫폼: iOS)(check1125) (파일 4)\n• 883a554 토큰 주소가 디스크 캐시에 남지 않게 · 웹 화면 글꼴은 셸 묶음에서 — 앱 크기 48 → 32MB (플랫폼: 공통)(check1125) (파일 5)\n• 7e960da build.sh: 실행 파일 strip -x(약 3MB) — 먼저 dSYM 을 앱 옆에 떠 둠 (플랫폼: 맥)(check1125) (파일 1)\n• 04420ee 아이폰 --check-webhost 고침: 비밀 값 칸은 작은 HTML(/sns-callback)로 · 받는 자리는 앱 묶음 안 (플랫폼: 공통)(check1125) (파일 1)\n• 63a6431 build.sh: Developer ID 가 없으면 까닭을 적고 멈춤 — 확인용 임시 서명은 APP_DEVID=- 로만 (플랫폼: 맥)(check1125) (파일 1)\n• f01f484 단추 이름: '빈 테스트 서버로 바꾸기' → '빈 테스트 서버로 변경', 열다섯 말 모두 '변경' 뜻으로 (플랫폼: 공통)(check1125) (파일 3)\n• b43db67 대비 고침: 고른 설정 탭 글 · 내가 만든 방 왕관 · 꾹 누르기 고리 색 토큰 (플랫폼: 공통)(check1125) (파일 2)\n• 4a50157 대비 검사(check_dark_contrast.mjs): 강조색 면 위 흰 글 · 그림 · 스위치 손잡이는 기록만 — 11-12 규칙대로 (플랫폼: 공통)(check1125) (파일 1)\n• 07fe4f0 통화 소리 검사가 바깥 망(구글 STUN)에 닿지 않게 — 127.0.0.1 에만 묶고 바깥 후보 막이 · 보통 통화 설정 대조 칸 (플랫폼: 공통)(check1125) (파일 2)\n• 84628cc 아이폰 --check-openurl: 시뮬레이터 openurl 은 iOS '열까요?' 확인 창이 사람 손을 기다려 못 씀 → 앱 안 자체 칸(IosLinks.mm beantalkIosLinkSelfTest — 붙은 장면 대리자에 scene:openURLContexts: · scene:continueUserActivity: 가 있는지, 유니버설 링크 꼴 NSUserActivity https://talk.beanent.com/room/31 을 넣어 앱까지) · scripts/links_ios_check.sh(시뮬레이터 한 대 — 스킴 등록 · --check-deeplink · --check-openurl, 통과) (파일 3)\n• 444976e 안드로이드 0.1.203: main 5afb953(바깥에서 여는 주소 · 1:1 대화방 · 새 로그인 화면) 합침 — 판 번호 (파일 2)\n• 3c24c68 안드로이드 0.1.202: main 5d37759(맥 0.1.200 딱지 숫자 세로 가운데) 합침 — 판 번호 (파일 1)\n• 1cbd55a 안드로이드 0.1.199: main aefd7c6(맥 0.1.197 안 읽은 수 딱지 숫자 세로 가운데) 합침 — 판 번호 (파일 1)\n• 99026f9 안드로이드 0.1.196: main 3798a3d(맥 0.1.194 강조색 단추 글 · 그림 세로 가운데) 합침 — 판 번호 (파일 1)\n• aea3095 talkTrayIconFile 을 맥 아닌 모든 판에 — goToTray 의 #else 갈래(안드로이드 · 아이폰)가 부르는데 윈도우만 있어 안드로이드 빌드가 깨짐(aed8037 이 만든 것) (파일 1)\n• be733be 안드로이드 0.1.193: main 014b530(맥 0.1.191 — 0.1.187 리디자인 · 강조색 · 세로 가운데 · 음성만 축소 숨김) 합침 — 판 번호 (파일 1)\n• 6c7d84c 안드로이드 0.1.191: main b71f024(맥 0.1.189 — 0.1.187 리디자인 · 강조색 그림자 · 세로 가운데 · 음성만 축소 숨김) 합침 — 판 번호 (파일 1)\n• 119e44b 안드로이드 0.1.187: main f7cc73c(맥 0.1.184) 합침 — 판 번호(0.1.184 맥 · 0.1.185 안드로이드 · 0.1.186 윈도우 다음) (파일 1)\n• 559649a 안드로이드 다리: BEAN-SHARED 공용 원본(src/android/BeanAndroidBridge) 사본으로 — sync.py ANDROIDBRIDGE (파일 2)\n• ef972a2 안드로이드 0.1.185: JNI 도우미가 널을 먼저 보고 예외를 남기던 것 고침(빈뮤즈 15bf59e7d 와 같은 고침) (파일 3)",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=959507",
- "exe_size": 14802392,
- "exe_sha256": "d37ab6a93ec8425d7167eae634a2bdf25881a8e43fd35c47d8e7b004e079942a",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=986139",
+ "exe_size": 14297344,
+ "exe_sha256": "0b93028431d6fbd34c8751d13f5d20ea1f932cccbbf636013dc7480158d524f2",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/talk-win-v0.1.208/BEAN-TALK-WIN-v0.1.208.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/talk-win-v0.1.210/BEAN-TALK-WIN-v0.1.210.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
