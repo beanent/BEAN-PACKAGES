@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "voice",
- "version": "0.4.146",
- "date": "2026.12.04",
- "notes": "개발 내역 0.4.146\n\nCHANGELOG_DEV\n\n0.4.146(윈도우) — 2026-11-25 0d482a3(빈보이스-실사): 보통 실행 프로브(--net-probe)를 Main.cpp initialise 앞에 검 · NetGuardProbe.h 를 BEAN-SHARED 3f4a5d4 판(가짜 서버)으로 — 0.4.145 는 발행 관문이 '프로브를 걸지 않은 앱 — 정적 검사만' 으로 지나가 Stable 에서 빠짐(관제 11-25 23:37). 기능 변화 없음. 아이폰은 이번에 안 냄(VERSION_IOS 그대로). 깨끗한 빌드 폴더(옛 build 는 build.old-0145 로 치움)에서 지음.\n\n커밋 (mac-v0.4.145..HEAD, 2개)\n\n• 210113c 맥 0.4.146: 보통 실행 프로브를 앱 시작부에 건 판(0d482a3, 기능 변화 없음) — 판 내역 (파일 3)\n• 0d482a3 맥(공통 소스): 보통 실행 바깥 길 프로브(--net-probe)를 앱 시작부에 검 — 발행 관문 netguard_gate.sh 가 정적 검사만 하고 지나가던 것(0.4.145 Stable 빠짐, 관제 11-25 23:50). 기능 변화 없음 (파일 2)",
+ "version": "0.4.147",
+ "date": "2026.12.08",
+ "notes": "고친 것\n• 실시간 분석 중에 앱이 갑자기 꺼지던 것을 고쳤어요.",
  "channel": "nightly",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=986131",
- "exe_size": 29717520,
- "exe_sha256": "7167efb4249d173e77eef3e9dc4146a4ccbef7468e2646fab8bd08b7566923ae",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991320",
+ "exe_size": 29734600,
+ "exe_sha256": "f83f499ab53b1ab4942ffd8c9a216f5e6ee43e62e2d16845141fb66270c88dbc",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/voice-win-v0.4.146/BEAN-VOICE-WIN-v0.4.146.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/voice-win-v0.4.147/BEAN-VOICE-WIN-v0.4.147.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
