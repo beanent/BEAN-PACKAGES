@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "station",
- "version": "1.0.82",
+ "version": "1.0.83",
  "date": "2026.12.08",
- "notes": "새로 된 것\n• 이제 빈스테이션에서 앱을 업데이트할 때 설치 창이 뜨지 않고, 컴퓨터 암호를 묻지 않아요. 진행률이 100%가 되면 업데이트가 끝난 거예요.\n• 업데이트하려는 앱이 켜져 있어도 끄라고 하지 않아요. 새 판을 받아 두었다가 그 앱을 끄는 순간 깔아 두니, 다시 켜면 새 판으로 열려요.\n• 암호는 이번 판을 처음 깔 때 한 번만 물어요.",
+ "notes": "고친 것\n• 빈스테이션에서 빈뮤즈를 업데이트하면 '업데이트 다시 시도'만 뜨고 새 판이 깔리지 않던 문제를 고쳤어요. 이제 빈뮤즈도 다른 앱처럼 진행률이 100%가 되면 업데이트가 끝나요.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991239",
- "pkg_size": 24899598,
- "pkg_sha256": "73e0528bb046289825360cbc3282afe846a732089e80eee2f8d4f0cd8a1b3642",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991456",
+ "pkg_size": 24900212,
+ "pkg_sha256": "5e94602f77ab0a559324378d382b7f9f0eddd2ae9a8179d405bde2f0f126cff7",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/station-mac-v1.0.82/BEAN-STATION-MAC-v1.0.82.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/station-mac-v1.0.83/BEAN-STATION-MAC-v1.0.83.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
