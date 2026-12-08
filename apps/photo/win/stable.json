@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "photo",
- "version": "0.1.72",
+ "version": "0.1.73",
  "date": "2026.12.08",
- "notes": "고친 것\n• 편집 화면 아래 목록에서 여러 장을 골라 내보내면 지금 사진 한 장만 내보내던 것을 고쳤습니다. 이제 기준 사진과 고른 사진이 모두 내보내기 대상이 되고, 사진 수 · 예상 크기 · 드는 크레딧도 고른 장 수대로 보입니다.\n• 얼굴 축소 같은 얼굴형 슬라이더를 끄는 동안에는 보이다가 손을 놓는 순간 덜 걸리거나 사라지던 것을 고쳤습니다.\n• 사람을 골라 따로 고친 얼굴이 있으면 얼굴 라인 보정 · 얼굴 축소 같은 얼굴형 값이 적용되지 않던 것을 고쳤습니다.\n• 입술 볼륨 · 이중턱 · 턱선 · 눈썹 화장 · 홍채 자리 · 옷 주름 · 쇄골 · 배경 정리 같은 칸에서 끄는 동안 그림과 놓은 뒤 그림이 다르던 것을 맞췄습니다.\n• 몸 탭 복근 · 쇄골이 끄는 동안에도 보이고, 몸통이 보이지 않는 사진에서 복근이 얼굴 · 목에 그려지지 않습니다.\n\n바뀐 것\n• 편집 화면에서 마우스 휠만 돌려도 마우스 아래 자리를 기준으로 확대 · 축소됩니다. Shift+휠은 예전처럼 사진을 옮깁니다.",
+ "notes": "고친 것\n• 체형 보정 뒤 배경 줄무늬 · 옛 손가락 자국을 메웠습니다. 몸이 비켜 간 자리에 남던 매끈한 회색 막 · 물결 · 줄무늬 · 옛 손가락 윤곽을 둘레 바닥 결(자갈 · 아스팔트 등)로 메웁니다.\n• 체형 · 얼굴형 보정을 하면 사람 둘레의 문틀 · 벽 · 선반 같은 배경이 사람과 같이 끌려 휘던 것을 줄였습니다.",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991234",
- "exe_size": 75605448,
- "exe_sha256": "493765b3e0f72781ec6b3f8596ae76b9f8013ee093f4891a5fdbe8bc006b39d8",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991251",
+ "exe_size": 75620064,
+ "exe_sha256": "bb52ee3ad38995b41456af4783a34557675ecca89b455777a5b6ebb46c47bff9",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-win-v0.1.72/BEAN-PHOTO-WIN-v0.1.72.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-win-v0.1.73/BEAN-PHOTO-WIN-v0.1.73.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
