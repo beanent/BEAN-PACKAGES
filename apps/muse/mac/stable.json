@@ -1,16 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.265",
+ "version": "1.1.266",
  "date": "2026.12.08",
- "notes": "고친 것\n• BEAN PROTUNE 화음 줄만 들으면 노트마다 앞에서 '틱' 하던 소리를 고쳤습니다. 원래 목소리의 자음 · 숨소리가 화음 줄에 그대로 들어가던 것으로, 이제 화음은 노트 자리의 노랫소리에서만 나고, 노트 앞뒤는 짧게 페이드되며 자음 · 숨 자리는 조용합니다(붙어 있는 노트 사이는 끊기지 않고 이어집니다). 재생과 화음 줄 추출 모두 같습니다. 원래 목소리 트랙은 그대로입니다.\n• 화음 구간(코드)이 노트 한가운데에서 바뀌는 자리 등에서 화음이 잠깐(몇 ms) 원래 목소리로 바뀌었다 돌아오던 것을 고쳤습니다.",
+ "notes": "고친 것\n• BEAN PROTUNE 화음 탭에서 화음을 고칠 때마다(음 옮기기 · 코드 바꾸기 · 구간 손질 등) 화면이 잠깐씩 멈추던 것을 고쳤습니다. 이제 화음 소리는 뒤에서 만들어지고 화면은 바로 움직입니다. 만들어지는 소리는 예전과 같습니다.\n• 프로젝트를 다시 연 뒤 처음 화음을 고칠 때 곡 전체 소리를 다시 만드느라 오래 멈추던 것을 고쳤습니다. 만들어 둔 화음은 튠 정보처럼 프로젝트에 저장된 그대로 다시 열리고, 화음을 지우거나 [다시 생성]을 누르기 전에는 새로 만들지 않습니다.\n• 화음 노트 끝에서 소리가 '뚝' 끊기던 것을 고쳤습니다. 화음 끝을 아주 짧게(0.02초) 줄여 끝내, 귀에 페이드로 들리지 않으면서 이음새가 끊기지 않습니다. 자음 뒤에 아주 짧게 남아 '틱' 하고 나던 화음 조각도 없앴습니다.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991284",
- "pkg_size": 63840041,
- "pkg_sha256": "e8b140c95dc84127c52fa26af6f5fc695ed5576fd42aacd74597a4fe997c74ed",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=991689",
+ "pkg_size": 63855144,
+ "pkg_sha256": "b9c51103acd43e283e052f201c6507ac689f46d6d6761461e4cc056142dda0fb",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.265/BEAN-MUSE-MAC-v1.1.265.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.266/BEAN-MUSE-MAC-v1.1.266.pkg"
  ],
- "notes_url": "https://beanent.com/bean_muse_news/991286",
  "mirror_of": "procBappsCheck"
 }
