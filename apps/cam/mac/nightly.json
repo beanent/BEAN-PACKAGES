@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "cam",
- "version": "0.1.152",
- "date": "2026.11.25",
- "notes": "바뀐 것\n• 두 번째로 켤 때부터 얼굴 보정이 훨씬 빨리 걸립니다. 처음 켤 때 AI 모델을 이 맥에 맞게 바꿔 두고, 다음부터는 그것을 그대로 씁니다. 보정 결과는 지금과 같습니다. 바꿔 둔 파일(약 300MB)은 앱을 새 판으로 올리면 옛 것을 지우고 다시 만듭니다.",
+ "version": "0.1.154",
+ "date": "2026.12.09",
+ "notes": "바뀐 것\n• 1080p · 1440p 카메라에서 얼굴 보정을 켰을 때 보정 분석이 가벼워졌습니다. 얼굴 자리를 찾는 그림을 작게 줄여 읽어, 보정 자리와 결은 그대로이고 컴퓨터가 쓰는 힘이 줄었습니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=973445",
- "pkg_size": 153773020,
- "pkg_sha256": "79625f20cc779a44ad9a635d7bcc7f80f2c909183e2ae5476b856c7de721599d",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994092",
+ "pkg_size": 153755602,
+ "pkg_sha256": "0d7d281a72ae77e993b95f6a4f1fa95417861c8ed14c5ef96fc1c2086df97030",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/cam-mac-v0.1.152/BEAN-CAM-MAC-v0.1.152.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/cam-mac-v0.1.154/BEAN-CAM-MAC-v0.1.154.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
