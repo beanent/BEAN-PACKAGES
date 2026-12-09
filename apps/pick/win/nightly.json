@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "pick",
- "version": "0.2.131",
- "date": "2026.12.08",
- "notes": "고친 것\n• 여러 영상을 차례로 픽하는 동안 다른 영상을 열어 고치면, 뒤 영상의 자막 · 하이라이트가 열어 둔 영상에 붙고 뒤 영상은 '못 만들었습니다'로 끝나던 것을 고쳤습니다. 한꺼번에 여러 개를 픽할 때 다른 영상의 자막이 붙던 것도 같이 고쳤습니다.",
+ "version": "0.2.132",
+ "date": "2026.12.10",
+ "notes": "새 기능\n• 자막 받아쓰기 엔진을 Cohere Transcribe 2 로 바꿨습니다. 한국어 견본에서 틀린 글자가 절반 아래로 줄었습니다. 모델(약 1.4GB)은 처음 받아쓸 때 한 번 받습니다.\n• 한국어 · 영어 · 일본어 · 중국어 등 14개 언어는 새 엔진으로, 그 밖의 언어는 예전처럼 Whisper 로 받아씁니다.",
  "channel": "nightly",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=990976",
- "exe_size": 50869024,
- "exe_sha256": "4e61e33e8f50263a93e2963e7076f748d074c3a80c4724838ba581591d6a7176",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994770",
+ "exe_size": 52090168,
+ "exe_sha256": "1e726a7756fa37b2d6902ab90162cb61dc0f0e5ba977a6cb3ad0f9ab119255e8",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-win-v0.2.131/BEAN-PICK-WIN-v0.2.131.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-win-v0.2.132/BEAN-PICK-WIN-v0.2.132.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
