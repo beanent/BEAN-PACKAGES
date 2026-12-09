@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.268",
- "date": "2026.12.09",
- "notes": "1.1.268 (2026-12-09)\n\n고친 것\n• 플러그인을 새로 걸 때 그 칸에 전에 있던 플러그인의 바이패스(꺼짐)가 남아 새 플러그인이 꺼진 채 걸리던 것을 고쳤습니다. 이제 새로 건 플러그인은 늘 켜진 채 걸리고, 플러그인을 다른 칸 · 트랙으로 옮기거나 복사하면 꺼짐 상태도 함께 따라갑니다. 저장한 프로젝트의 꺼짐 상태는 그대로 열립니다.\n• 파일 보관함 · 루프 브라우저 · 프로젝트 점검 · 대시보드 최근 프로젝트 · 마스터링 · 빈 샘플러 목록에서 긴 파일 이름이 끝만 잘려 비슷한 이름끼리 구분되지 않던 것을 고쳤습니다. 이제 이름 가운데를 줄이고 확장자는 남깁니다. 복구 안내에서는 프로젝트 이름이 길어도 자동저장 시각이 보입니다.",
+ "version": "1.1.269",
+ "date": "2026.12.10",
+ "notes": "1.1.269 (2026-12-10)\n\n고친 것\n• 최근 판에서 오디오 설정의 장치 종류에 ASIO 가 나오지 않아 ASIO 오디오 인터페이스(베링거 UMC 등)를 고를 수 없던 것을 고쳤습니다. 다른 프로그램이 ASIO 를 쓰고 있지 않아도 생기던 문제로, 이제 ASIO 가 늘 목록에 나옵니다. 고른 장치 · 설정은 그대로 두며, ASIO 대신 다른 장치로 켜져 있었다면 오디오 설정에서 ASIO 를 한 번 다시 고르면 됩니다.",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994512",
- "exe_size": 37987368,
- "exe_sha256": "e4d14efccda27f18514dabd9f872b39bcf2854390abf79534b57bc8c711524b9",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994659",
+ "exe_size": 37996216,
+ "exe_sha256": "cf12a405760c2f9e308d81f1a08bb3284f02d87f82463608793ac7ea764596ab",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.268/BEAN-MUSE-WIN-v1.1.268.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.269/BEAN-MUSE-WIN-v1.1.269.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
