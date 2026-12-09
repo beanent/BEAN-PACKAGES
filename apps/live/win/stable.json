@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "live",
- "version": "0.1.37",
- "date": "2026.11.29",
- "notes": "고친 것\n• 소리 소스에 넣은 플러그인(인서트)의 값을 바꾸고 앱을 다시 켜면 처음 값으로 돌아가던 것을 고쳤습니다. 플러그인 창을 닫을 때와 앱을 끌 때 바꾼 값이 남습니다.\n• 따로 떼어 띄운 칸(장면 전환 · 통계 등)의 창을 옮기거나 크기를 바꾼 뒤 다시 켜면 처음 띄운 자리로 돌아가던 것을 고쳤습니다.\n• 설정 › 오디오에서 고른 마이크 · 데스크톱 소리 장치가 새 장면 모음을 만들면 기본 장치로 돌아가던 것을 고쳤습니다.\n• 설정 › 오디오 › 새 소스 모니터 값이 새로 넣은 소리 소스에 걸리지 않던 것을 고쳤습니다.\n• 다른 판이나 맥 판에서 쓰던 설정 · 장면 모음 파일을 열었다가 저장해도, 이 판이 모르는 값을 지우지 않고 그대로 남깁니다.\n• 장면 · 소스 · 소리 믹서 · 장면 전환 목록 · 빠른 전환 · 인서트에서 오른쪽 단추로 여는 차림표가 마우스 포인터 자리에 뜹니다. 화면 오른쪽이나 아래 끝에서 열면 화면 안으로 밀려 들어옵니다. 예전에는 포인터 위나 왼쪽, 또는 줄 아래에 떴습니다.\n• 새로 만든 윈도우 계정처럼 임시 폴더가 아직 없을 때 플러그인 목록 훑기가 아무 말 없이 실패하던 것을 고쳤습니다.",
+ "version": "0.1.38",
+ "date": "2026.12.09",
+ "notes": "바뀐 것\n• 카메라 얼굴 보정을 켜도 송출 · 녹화 화면이 끊기지 않습니다. 1080p 초당 60장에서 보정을 켜면 가끔 밀리던 장이 밀리지 않게 되었습니다.\n• 4K 카메라(MJPG · H.264)에서 얼굴을 찾는 일이 세 배쯤 빨라져, 보정을 켠 화면이 더 빨리 따라옵니다.\n• 초당 60장 카메라는 얼굴 자리를 한 장 걸러 새로 잡고 사이 장은 앞뒤로 이어 그립니다. 보정 자리와 결은 그대로입니다.",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=979471",
- "exe_size": 156112784,
- "exe_sha256": "d4cfbbde24117fa647ea7f34c1f5d66a2e4268f516725bd46fe3c383f178f7a8",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=993911",
+ "exe_size": 155394192,
+ "exe_sha256": "78079933e78c86905ba28294238aca230362899368bbc0d14b78586430bcb046",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/live-win-v0.1.37/BEAN-LIVE-WIN-v0.1.37.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/live-win-v0.1.38/BEAN-LIVE-WIN-v0.1.38.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
