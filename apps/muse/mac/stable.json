@@ -1,16 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.267",
+ "version": "1.1.268",
  "date": "2026.12.09",
- "notes": "고친 것\n• BEAN PROTUNE 화음 탭에서 재생 · 스크롤 · 화음 손질 중에 화면이 뚝뚝 끊기던 것을 고쳤습니다. 바뀐 자리만 다시 그리고, 흐리게 보이는 멜로디 노트를 가볍게 그립니다. 보이는 그림은 예전과 같습니다.\n• 멜로디 노트와 노트 사이에 살짝 뜬 틈에서 화음만 끊겨 어색하게 들리던 것을 고쳤습니다. 같은 화음 구간 안에서 틈이 짧으면(0.25초 또는 8분음표 중 짧은 쪽까지) 화음이 끊기지 않고 다음 노트까지 이어집니다. 앞뒤 화음 음이 같으면 다시 치지 않고 한 노트로 이어집니다. 숨 · 쉼표처럼 긴 틈은 지금처럼 조용합니다.\n• BEAN 플러그인 창(COMPRESSOR 등) 머리 줄에서 사이드체인 고르개가 트랙 이름 길이만큼 길어져 머리 줄이 한 줄 더 생기던 것을 고쳤습니다. 닫힌 상자는 다른 고르개와 같은 길이로 두고 긴 이름은 줄여 보이며, 눌렀을 때 나오는 목록만 이름에 맞춰 넓어지고 창 밖으로 나가지 않습니다.\n• BEAN PROTUNE 화음 탭에서 가로로 스크롤할 때 목표선 점선이 화면 왼쪽 끝을 지나는 순간 한 칸씩 튀던 것을 고쳤습니다.\n\n새로 생긴 것\n• 화음 탭에 [이음 ▾]이 생겼습니다. 화음을 이어 줄 틈 길이를 자동 · 끔 · 50~500 ms 중에서 고릅니다. 고른 값은 프로젝트에 저장되고 되돌리기도 됩니다.",
+ "notes": "고친 것\n• 플러그인을 새로 걸 때 그 칸에 전에 있던 플러그인의 바이패스(꺼짐)가 남아 새 플러그인이 꺼진 채 걸리던 것을 고쳤습니다. 이제 새로 건 플러그인은 늘 켜진 채 걸리고, 플러그인을 다른 칸 · 트랙으로 옮기거나 복사하면 꺼짐 상태도 함께 따라갑니다. 저장한 프로젝트의 꺼짐 상태는 그대로 열립니다.\n• 파일 보관함 · 루프 브라우저 · 프로젝트 점검 · 대시보드 최근 프로젝트 · 마스터링 · 빈 샘플러 목록에서 긴 파일 이름이 끝만 잘려 비슷한 이름끼리 구분되지 않던 것을 고쳤습니다. 이제 이름 가운데를 줄이고 확장자는 남깁니다. 복구 안내에서는 프로젝트 이름이 길어도 자동저장 시각이 보입니다.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994082",
- "pkg_size": 64001255,
- "pkg_sha256": "0c4d1d8ce0e5f8144e8748c4fe87cb03009cb3b2bcc45a73d0daf6957f2e285e",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994401",
+ "pkg_size": 64019226,
+ "pkg_sha256": "5580477aa32707266e1313e4302ddbc367a28d6c4e3ff5a46961858d9619d92b",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.267/BEAN-MUSE-MAC-v1.1.267.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.268/BEAN-MUSE-MAC-v1.1.268.pkg"
  ],
- "notes_url": "https://beanent.com/bean_muse_news/994084",
  "mirror_of": "procBappsCheck"
 }
