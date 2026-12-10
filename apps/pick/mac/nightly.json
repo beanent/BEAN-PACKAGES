@@ -3,7 +3,7 @@
  "app": "pick",
  "version": "0.2.132",
  "date": "2026.12.10",
- "notes": "새 기능\n• 자막 받아쓰기 엔진을 Cohere Transcribe 2 로 바꿨습니다. 한국어 견본에서 틀린 글자가 절반 아래로 줄었습니다. 모델(약 1.4GB)은 처음 받아쓸 때 한 번 받습니다.\n• 한국어 · 영어 · 일본어 · 중국어 등 14개 언어는 새 엔진으로, 그 밖의 언어는 예전처럼 Whisper 로 받아씁니다.",
+ "notes": "새로 생긴 것\n• 자막 받아쓰기 엔진을 Cohere Transcribe 2 로 바꿨습니다.\n  – 한국어 견본에서 틀린 글자가 절반 아래로 줄었습니다.\n  – 모델(약 1.4GB)은 처음 받아쓸 때 한 번 받습니다.\n• 한국어 · 영어 · 일본어 · 중국어 등 14개 언어는 새 엔진으로, 그 밖의 언어는 예전처럼 Whisper 로 받아씁니다.",
  "channel": "nightly",
  "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994804",
  "pkg_size": 57327336,
@@ -11,5 +11,6 @@
  "pkg_mirrors": [
   "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-mac-v0.2.132/BEAN-PICK-MAC-v0.2.132.pkg"
  ],
+ "notes_url": "https://beanent.com/bean_pick_news/994805",
  "mirror_of": "procBappsCheck"
 }
