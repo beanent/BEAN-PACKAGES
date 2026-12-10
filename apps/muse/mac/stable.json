@@ -1,16 +1,16 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.268",
- "date": "2026.12.09",
- "notes": "고친 것\n• 플러그인을 새로 걸 때 그 칸에 전에 있던 플러그인의 바이패스(꺼짐)가 남아 새 플러그인이 꺼진 채 걸리던 것을 고쳤습니다. 이제 새로 건 플러그인은 늘 켜진 채 걸리고, 플러그인을 다른 칸 · 트랙으로 옮기거나 복사하면 꺼짐 상태도 함께 따라갑니다. 저장한 프로젝트의 꺼짐 상태는 그대로 열립니다.\n• 파일 보관함 · 루프 브라우저 · 프로젝트 점검 · 대시보드 최근 프로젝트 · 마스터링 · 빈 샘플러 목록에서 긴 파일 이름이 끝만 잘려 비슷한 이름끼리 구분되지 않던 것을 고쳤습니다. 이제 이름 가운데를 줄이고 확장자는 남깁니다. 복구 안내에서는 프로젝트 이름이 길어도 자동저장 시각이 보입니다.",
+ "version": "1.1.270",
+ "date": "2026.12.10",
+ "notes": "고친 것\n• BEAN PROTUNE 화음 탭에서 구간 단추를 누르거나 화음을 연달아 고를 때 화면이 끊기던 것을 더 고쳤습니다. 누르기 · 연달아 누르기 · 스크롤 · 재생 모두 60프레임을 지킵니다. 보이는 그림은 예전과 같습니다.\n• 화음 구간 안에서 멜로딕 노트 사이 빈칸이나 노트 뒤에 원음이 소리 나고 있는데 화음은 조용하던 것을 고쳤습니다. 이제 박자는 화음 구간 안 원음 소리를 따르고, 멜로딕 노트가 없는 자리는 원음 음정 라인을 기준으로 화음을 쌓습니다. 원음이 쉬는 곳에서는 화음도 쉽니다.\n\n바뀐 것\n• 화음 구간을 새로 그리거나 지울 때 박자 칸에 맞추지 않고 끈 자리 그대로 그려집니다. 기존 구간 위에 겹쳐 그리면 겹친 경계마다 구간이 나뉩니다.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994401",
- "pkg_size": 64019226,
- "pkg_sha256": "5580477aa32707266e1313e4302ddbc367a28d6c4e3ff5a46961858d9619d92b",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994883",
+ "pkg_size": 64059829,
+ "pkg_sha256": "48a23c75b33f11dac8f66f69914af1d4bcc7c264f2f011e8412035e6165cd1fd",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.268/BEAN-MUSE-MAC-v1.1.268.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.270/BEAN-MUSE-MAC-v1.1.270.pkg"
  ],
- "notes_url": "https://beanent.com/bean_muse_news/994403",
+ "notes_url": "https://beanent.com/bean_muse_news/994884",
  "mirror_of": "procBappsCheck"
 }
