@@ -3,7 +3,7 @@
  "app": "pick",
  "os": "mac",
  "app_version": "0.2.132",
- "source": "BeanPick 7fe67b2d Source/Core/FaceModels.cpp Source/Core/AsrLocal.cpp",
+ "source": "BeanPick 9b8f1080 Source/Core/FaceModels.cpp Source/Core/AsrLocal.cpp",
  "base": "Application Support",
  "files": [
   {
@@ -107,19 +107,6 @@
    "required": true
   },
   {
-   "path": "BEAN/models/cohere-transcribe-2.0-Q4_K_M.gguf",
-   "bytes": 1404711296,
-   "sha256": "27ce7f9d9a69bf00353e8d69a17a4a79f070fad993a3e836ab76514589da8890",
-   "urls": [
-    "https://huggingface.co/handy-computer/cohere-transcribe-2.0-gguf/resolve/c5ee570b152bafdede71a08da15a10526d889209/cohere-transcribe-2.0-Q4_K_M.gguf?download=true"
-   ],
-   "required": true,
-   "alt": [
-    "BEAN AutoCut/models/cohere-transcribe-2.0-Q4_K_M.gguf",
-    "BEAN AUTOCUT/models/cohere-transcribe-2.0-Q4_K_M.gguf"
-   ]
-  },
-  {
    "path": "BEAN/models/ggml-large-v3-turbo-q5_0.bin",
    "bytes": 574041195,
    "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
@@ -127,12 +114,12 @@
     "https://github.com/beanent/BEAN-PACKAGES/releases/download/asr-whisper-ggml-5359861/ggml-large-v3-turbo-q5_0.bin",
     "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo-q5_0.bin?download=true"
    ],
-   "required": false,
+   "required": true,
    "alt": [
     "BEAN AutoCut/models/ggml-large-v3-turbo-q5_0.bin",
     "BEAN AUTOCUT/models/ggml-large-v3-turbo-q5_0.bin"
    ]
   }
  ],
- "total_bytes": 2180680595
+ "total_bytes": 775969299
 }
