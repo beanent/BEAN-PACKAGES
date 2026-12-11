@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.270",
- "date": "2026.12.10",
- "notes": "1.1.270 (2026-12-10)\n\n고친 것\n• BEAN PROTUNE 화음 탭에서 구간 단추를 누르거나 화음을 연달아 고를 때 화면이 끊기던 것을 더 고쳤습니다. 누르기 · 연달아 누르기 · 스크롤 · 재생 모두 60프레임을 지킵니다. 보이는 그림은 예전과 같습니다.\n• 화음 구간 안에서 멜로딕 노트 사이 빈칸이나 노트 뒤에 원음이 소리 나고 있는데 화음은 조용하던 것을 고쳤습니다. 이제 박자는 화음 구간 안 원음 소리를 따르고, 멜로딕 노트가 없는 자리는 원음 음정 라인을 기준으로 화음을 쌓습니다. 원음이 쉬는 곳에서는 화음도 쉽니다.\n\n바뀐 것\n• 화음 구간을 새로 그리거나 지울 때 박자 칸에 맞추지 않고 끈 자리 그대로 그려집니다. 기존 구간 위에 겹쳐 그리면 겹친 경계마다 구간이 나뉩니다.",
+ "version": "1.1.271",
+ "date": "2026.12.12",
+ "notes": "1.1.271 (2026-12-12)\n\n바뀐 것\n• BEAN PROTUNE 화음 탭의 화음 노트가 코드 줄에 그은 구간의 시작부터 끝까지 이어집니다. 멜로딕 노트는 음 높이를 정하는 데만 쓰고, 노트 사이 빈칸과 노트가 없는 자리는 바로 앞 음 높이를 이어 갑니다. 원음이 쉬는 곳에서는 화음도 쉽니다.\n\n고친 것\n• BEAN PROTUNE 화음 탭에서 고른 구간이 없을 때 그래프에 보라색 세로줄이 잘못 그려질 수 있던 것을 고쳤습니다.",
  "channel": "nightly",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994978",
- "exe_size": 38034304,
- "exe_sha256": "22b192c5837364397f3666fa9f043bffa2cfc2e4ce0c4e032d5480e12d022ddb",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=996226",
+ "exe_size": 38039072,
+ "exe_sha256": "48e0fdbb6a0c0072501f8ac2fbd899377e2f1ec56c68a7b98e22f710da4f99a0",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.270/BEAN-MUSE-WIN-v1.1.270.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.271/BEAN-MUSE-WIN-v1.1.271.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
