@@ -9,7 +9,7 @@
  "pkg_size": 57343071,
  "pkg_sha256": "70a6399ca4e918a1b8497e84d941671e2fcdc23c49bb5a8e7cdbe74c8ec7679e",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-mac-v0.2.133/BEAN-PICK-MAC-v0.2.133.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-v0.2.133/BEAN-PICK-MAC-v0.2.133.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
