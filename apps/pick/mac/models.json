@@ -2,7 +2,7 @@
  "format": "bean-app-models-v1",
  "app": "pick",
  "os": "mac",
- "app_version": "0.2.132",
+ "app_version": "0.2.133",
  "source": "BeanPick 9b8f1080 Source/Core/FaceModels.cpp Source/Core/AsrLocal.cpp",
  "base": "Application Support",
  "files": [
