@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "photo",
- "version": "0.1.75",
- "date": "2026.12.09",
- "notes": "바뀐 것\n• 사진을 확대한 뒤 어느 탭에서든 사진을 끌어 옮길 수 있습니다. 몸 탭에서는 그냥 끌면 옮겨지고, 자르기 탭에서는 틀 밖을 끌면 옮겨집니다. 도구를 쥐고 있을 때는 가운데 단추로 끌면 옮겨집니다.\n\n고친 것\n• 체형 보정에서 '배경 왜곡 최소화'를 켜면 사람 둘레 배경의 곧은 선이 끊기거나, 머리 위에 선 조각 · 짧은 사선이 생기거나, 머리 · 어깨 · 팔 둘레에 밝은 테두리 · 밝은 점이 생기던 것을 고쳤습니다. 이제 선은 사람 바로 옆에서도 끊기지 않고 이어지며, 끈 것보다 덜 휩니다.",
+ "version": "0.1.76",
+ "date": "2026.12.12",
+ "notes": "고친 것\n• 체형 보정에서 '배경 왜곡 최소화'를 켜면 사람 둘레의 책장 · 선반 같은 배경이 계단처럼 잘리거나 책 조각이 떠 보이던 것, 자갈 바닥에 소용돌이 얼룩이 생기던 것을 고쳤습니다. 이제 사람 둘레 배경은 끊기지 않고 한 장으로 부드럽게 이어지며, 사람에서 먼 배경은 원본 그대로 둡니다.",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=993907",
- "exe_size": 75639080,
- "exe_sha256": "3550fc2f85961eb4af198d957961d122d6cd3210b24fd31431298992af2e1885",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=996499",
+ "exe_size": 75641128,
+ "exe_sha256": "b450da0c24c37e75cf91876d0cf5d1006a189f5f52a8223dc53f911753017d61",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-win-v0.1.75/BEAN-PHOTO-WIN-v0.1.75.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/photo-win-v0.1.76/BEAN-PHOTO-WIN-v0.1.76.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
