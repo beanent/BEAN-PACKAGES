@@ -2,7 +2,7 @@
  "format": "bean-app-models-v1",
  "app": "photo",
  "os": "win",
- "app_version": "0.1.75",
+ "app_version": "0.1.76",
  "source": "BeanPhoto e708a9f Source/Retouch/PhotoModels.cpp",
  "base": "Application Support",
  "files": [
