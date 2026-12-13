@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.274",
+ "version": "1.1.275",
  "date": "2026.12.14",
- "notes": "1.1.274 (2026-12-13)\n\n고친 것\n• BEAN PROTUNE 화음 탭: 한 코드 구간 안에서 화음 음 높이가 바뀌는 곳, 멜로딕 노트(튠)가 있는 곳과 없는 곳이 바뀌는 곳에서 화음이 '틱' 소리를 내며 끊기던 것을 고쳤습니다. 같은 구간의 화음은 하나로 이어져 나고, 음 높이는 부드럽게 옮겨 갑니다. 원음이 쉬거나 자음 · 숨인 곳에서는 지금처럼 화음도 쉽니다.",
+ "notes": "1.1.275 (2026-12-14)\n\n바뀐 것\n• BEAN PROTUNE 화음 탭 단축키: 1 = 기본 도구(화음 노트 선택 · 노트별 음정 바꾸기), 2 = 화음 영역 도구입니다.\n• 화음 영역 도구를 하나로 합쳤습니다. 왼쪽으로 끌면 화음 영역을 정하고, 오른쪽으로 끌면 그 자리 화음 영역을 지웁니다. 마우스로 쓰는 화면에서는 따로 있던 [구간 삭제] 단추를 없앴습니다(터치 화면은 그대로).\n• 화음 영역 하나에는 코드가 하나입니다. 새로 그린 영역이 그 안에 있던 구간 경계에서 여러 코드로 나뉘지 않습니다.\n\n고친 것\n• 화음 소리가 보코더를 돌린 것처럼 기계 소리가 나고, 뚝뚝 끊기고, 오토튠처럼 바뀌던 것을 고쳤습니다. 이제 화음은 원음을 키만 바꿔 올린 소리입니다. 원음의 비브라토와 음 끌기가 그대로 남고, 코드가 바뀌는 곳에서는 음 간격만 부드럽게 옮겨 갑니다.\n• 화음 영역이 바뀌는 이음새(코드가 바뀌는 곳, 영역 사이 좁은 틈)에서 소리가 살짝 튀던 것을 고쳤습니다.\n• 예전 버전에서 저장한 프로젝트를 열면 화음 소리를 새 방식으로 한 번 다시 만듭니다. 화음 데이터와 손으로 고친 것은 그대로입니다.",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=997919",
- "exe_size": 43915216,
- "exe_sha256": "3dd59297a6e3a120fe46c744d0475c8db7bac53b56fc175779f47151e4bc313d",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=997942",
+ "exe_size": 43923120,
+ "exe_sha256": "50f646d30f5c72ed4b9b2d244d4fda8c50814263e61bd38f778c5de5e1301773",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.274/BEAN-MUSE-WIN-v1.1.274.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.275/BEAN-MUSE-WIN-v1.1.275.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
