@@ -2,8 +2,8 @@
  "format": "bean-app-models-v1",
  "app": "voice",
  "os": "mac",
- "app_version": "0.4.150",
- "source": "BeanVoice 143b903 Source/Core/VocalIsolate.cpp",
+ "app_version": "0.4.151",
+ "source": "BeanVoice 88bdd2e Source/Core/VocalIsolate.cpp",
  "base": "Application Support",
  "files": [
   {
