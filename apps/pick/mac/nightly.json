@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "pick",
- "version": "0.2.133",
- "date": "2026.12.13",
- "notes": "고친 것\n• 일반 픽에서 말이 끝난 뒤에도 긴 무음 구간이나 영상 끝까지 자막이 남던 문제를 고쳤습니다. 짧은 쉼에서는 다음 자막이 나올 때까지 앞 자막을 유지합니다.",
+ "version": "0.2.134",
+ "date": "2026.12.19",
+ "notes": "새 기능\n• AI 어시스턴트 버튼을 눌러 빈픽 사용법을 묻거나 “첫 번째와 두 번째 클립 사이에 디졸브를 넣어 줘”처럼 편집을 요청할 수 있습니다.\n• 설정에서 AI 연동 방식 여덟 가지 중 하나를 선택할 수 있습니다. Anthropic, OpenAI, Google, 개인 서버는 API로, Claude Code, 안티그래비티, Codex는 CLI로 연결합니다. Ollama는 내 컴퓨터에서 실행할 수 있습니다.\n• Apple Silicon 맥에서는 내 목소리를 살려 다른 언어로 더빙할 수 있습니다. Claude Code, 안티그래비티, Codex 중 하나를 연결한 뒤 혼자 말한 부분이 3초 이상 이어지는 클립을 선택하고 본인 목소리임을 확인해 주세요.\n• 처음 더빙할 때 설치 파일(약 185MB)과 음성 모델(약 3.1GB)을 따로 받습니다. 더빙한 음성과 번역 자막은 편집 목록에 새 버전으로 추가됩니다. 원본과 영상 속 입 모양은 그대로 유지됩니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=996967",
- "pkg_size": 57343071,
- "pkg_sha256": "70a6399ca4e918a1b8497e84d941671e2fcdc23c49bb5a8e7cdbe74c8ec7679e",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1002230",
+ "pkg_size": 57988401,
+ "pkg_sha256": "65fa0011eb99f8387e479a79d4d3c87efd1a4463c61ab2647ff391112c3c23e7",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-v0.2.133/BEAN-PICK-MAC-v0.2.133.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-mac-v0.2.134/BEAN-PICK-MAC-v0.2.134.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
