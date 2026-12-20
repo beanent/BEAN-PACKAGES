@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.280",
+ "version": "1.1.281",
  "date": "2026.12.20",
- "notes": "새로 생긴 것\n• AI 어시스턴트가 악기를 걸면 곡과 파트에 맞는 프리셋을 고르고 필터 · 엔벨로프 · 밝기 같은 음색 값을 바꾼 뒤, 바뀐 값을 다시 읽어 확인합니다. 빈뮤즈 악기와 추가로 설치한 악기 모두 처음 불러온 소리 그대로 두지 않고, 바꾼 것은 되돌리기 한 번으로 되돌아갑니다(맥 · 윈도우).\n• AI 어시스턴트에게 작곡 · 편곡 · 반주를 맡기면 믹스와 마스터링까지 끝냅니다. 트랙마다 볼륨 · 팬을 맞추고, 장르에 맞춰 리버브(필요하면 딜레이) FX 트랙으로 보내며(킥 · 베이스는 적게), 버스와 마스터에 글루 컴프를 겁니다. 전체 소리 크기는 보컬 멜로디가 있으면 -11 LUFS, 없으면 -14 LUFS에 맞추고, 잰 값(통합 LUFS · 트루 피크)을 알려 줍니다(맥 · 윈도우).\n\n바뀐 것\n• AI 어시스턴트에게 작곡 · 편곡 · 반주를 부탁하면 질문지가 바로 뜹니다. 예전에는 AI가 프로젝트를 읽고 추천을 모두 고른 뒤에야 떴습니다. '전체 추천대로'로 낸 항목은 답을 받은 AI가 요청에 맞춰 고르고, 질문지 아래 빈 말풍선과 '답을 쓰지 않고 끝냈습니다' 안내는 나오지 않습니다(맥 · 윈도우).\n• 피아노 롤을 축소하면 세로 격자선이 배율에 맞춰 줄어듭니다. 박자선은 간격이 좁아지면 감추고 마디선은 1 · 2 · 4 · 8마디마다 그려, 크게 축소해도 화면이 선으로 까맣게 되지 않습니다(맥 · 윈도우).",
+ "notes": "고친 것\n• AI 어시스턴트에게 처음 말을 걸 때 화면이 잠깐 멈추던 문제를 고쳤습니다. 안티그래비티 · 코덱스로 대화하면 첫 메시지를 보낸 뒤 3초 넘게 화면이 굳었는데, 이제는 바로 '생각 중' 표시가 뜨고 답이 오는 동안에도 화면이 멈추지 않습니다(맥 · 윈도우).",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1011116",
- "pkg_size": 72579681,
- "pkg_sha256": "6013d5ba1294079f0c2773cfa2607763a97ebefd7a0500b4b1924d8af2184011",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1011131",
+ "pkg_size": 72582368,
+ "pkg_sha256": "dd715f0e29f9e3a07913929f86518efe926bf0a804eba479ccee093fa8c3b306",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.280/BEAN-MUSE-MAC-v1.1.280.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.281/BEAN-MUSE-MAC-v1.1.281.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
