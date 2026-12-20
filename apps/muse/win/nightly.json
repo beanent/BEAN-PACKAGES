@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.279",
+ "version": "1.1.281",
  "date": "2026.12.20",
- "notes": "1.1.279 (2026-12-20)\n\n새로 생긴 것\n• AI 어시스턴트에게 작곡 · 편곡 · 믹스 · 반주를 통째로 맡기면 먼저 질문지를 띄웁니다. 고르고 싶은 것만 고르면 되고, '전체 추천대로'를 누르면 AI가 곡에 맞춰 나머지를 정해 바로 시작합니다. 답은 프로젝트에 저장됩니다(맥 · 윈도우).\n• BEAN NEXUS에서 빈뮤즈를 창 없이 돌려 작곡 · 편곡 · 믹스 · 내보내기를 맡길 수 있습니다. 새 프로젝트를 만들거나 있던 프로젝트를 열어 작업하고, 여러 작업을 동시에 돌려도 됩니다. 만든 프로젝트는 빈뮤즈 창에서 그대로 열어 이어서 고칠 수 있습니다(맥 · 윈도우).\n\n바뀐 것\n• 창 없는 작업이 쓰고 있는 프로젝트는 빈뮤즈 창에서 열거나 이름을 바꾸거나 지우지 않고 알려 줍니다. 작업이 끝나면 풀립니다.",
+ "notes": "1.1.281 (2026-12-20)\n\n고친 것\n• AI 어시스턴트에게 처음 말을 걸 때 화면이 잠깐 멈추던 문제를 고쳤습니다. 안티그래비티 · 코덱스로 대화하면 첫 메시지를 보낸 뒤 3초 넘게 화면이 굳었는데, 이제는 바로 '생각 중' 표시가 뜨고 답이 오는 동안에도 화면이 멈추지 않습니다.",
  "channel": "nightly",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1011121",
- "exe_size": 45063536,
- "exe_sha256": "db95b6d603c72de9e99840950200812795e808c5d1e7f3a87cccc44656c8d11c",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1011129",
+ "exe_size": 45114496,
+ "exe_sha256": "ea238195f6e99878fa393947596346ccf39855e784f223ffce56cf0d99b5f4a0",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.279/BEAN-MUSE-WIN-v1.1.279.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-win-v1.1.281/BEAN-MUSE-WIN-v1.1.281.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
