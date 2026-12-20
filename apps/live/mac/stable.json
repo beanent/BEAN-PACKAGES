@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "live",
- "version": "0.1.38",
- "date": "2026.12.09",
- "notes": "바뀐 것\n• 1080p · 1440p 카메라에서 얼굴 보정을 켰을 때 보정 분석이 가벼워졌습니다. 얼굴 자리를 찾는 그림을 작게 줄여 읽어, 보정 자리와 결은 그대로이고 컴퓨터가 쓰는 힘이 줄었습니다.",
+ "version": "0.1.40",
+ "date": "2026.12.20",
+ "notes": "고친 것\n• 다른 앱과 함께 산 묶음 라이선스(올팩 · 마스터)가 이 앱에 바로 적용되지 않던 것을 고쳤습니다. 빈라이선스에 로그인되어 있으면 앱을 켤 때 이 앱 라이선스를 알아서 받아 옵니다.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994094",
- "pkg_size": 162532906,
- "pkg_sha256": "d7812ad20568593fef2e873c6ae74bef51b3a677cec340f13ca5eebe663c432b",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1009429",
+ "pkg_size": 162533344,
+ "pkg_sha256": "e2bb5a232251ab2208beb8fe6e6d881cab26bc4561491e67f1f4de52dcc2016c",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/live-mac-v0.1.38/BEAN-LIVE-MAC-v0.1.38.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/live-mac-v0.1.40/BEAN-LIVE-MAC-v0.1.40.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
