@@ -1,16 +1,15 @@
 {
  "error": 0,
  "app": "pick",
- "version": "0.2.132",
- "date": "2026.12.10",
- "notes": "바뀐 것\n• 자막 받아쓰기 엔진을 개선했습니다.",
+ "version": "0.2.139",
+ "date": "2026.12.20",
+ "notes": "고친 것\n• 소리 크기 맞춤(라우드니스)을 켜고 영상이나 mp3 로 내보낼 때, 압축한 뒤 소리 봉우리가 정한 천장을 조금 넘던 것을 고쳤습니다. 압축으로 오르는 만큼 미리 여유를 두고, 내보낸 파일을 다시 재어 결과에 함께 적습니다.\n• 긴 영상을 내보낼 때 메모리를 매우 많이 쓰던 것을 고쳤습니다(11분 영상에서 약 19 GB). 소리를 영상과 함께 조금씩 담아 메모리가 늘지 않습니다. 뮤직플레이어 영상 내보내기도 같습니다.",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=994770",
- "exe_size": 52090168,
- "exe_sha256": "1e726a7756fa37b2d6902ab90162cb61dc0f0e5ba977a6cb3ad0f9ab119255e8",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1009414",
+ "exe_size": 61534048,
+ "exe_sha256": "db7843c181e40ec339ca4631590befad78e2f3349b62eb6e330d01ca5e30d4db",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-win-v0.2.132/BEAN-PICK-WIN-v0.2.132.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-win-v0.2.139/BEAN-PICK-WIN-v0.2.139.exe"
  ],
- "notes_url": "https://beanent.com/bean_pick_news/994781",
  "mirror_of": "procBappsCheck"
 }
