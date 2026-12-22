@@ -3,7 +3,7 @@
  "app": "mount",
  "version": "0.1.60",
  "date": "2026.12.04",
- "notes": "개발 내역 0.1.60\n\nCHANGELOG_DEV\n\n0.1.60 (윈도우) — 서버 목록 화면을 0.1.58 꼴로 되돌림(대표님 11-28 \"빈마운트 디자인 … 돌려놔줘\")\n\n• 154f001(0.1.59 서버 목록 테이블형)의 화면 변경을 되돌림: Sources/RootView.swift · Controls.swift(CellSwitch · PageCell) · Snapshot.swift(folded_ · pages_ · pagesNarrow_) · README 그림 뜨기 줄. Sources 는 0.1.58(52ba4b8)과 같고 App.swift 의 검사 실행 URLCache 두 줄만 다르다(검사 전용, 화면 아님).\n• 남긴 것: SFTP noappledouble · noapplexattr(52ba4b8), 빌드 swiftc -O -wmo(eab5d18), 검사 실행 URL 캐시 디스크 끔.\n• 입력 칸 아래 안내 글 셋(키체인 저장 · SFTP 원격 경로 · 파인더에 보일 이름)도 0.1.58 자리 그대로.\n• 윈도우: 0.1.59 표 꼴은 윈도우 코드에 들어간 적 없음(Windows/Source 변경 없음) — '윈도우가 따라야 할 것'(0.1.59 칸)은 하지 않는다.\n• 이 맥북 규칙대로 화면을 띄우는 검사(check_all.sh)는 돌리지 않음 — 0.1.58 소스와 대조 · macOS 12 타깃 타입 검사 · 릴리즈 컴파일만.\n\n커밋 (mac-v0.1.59..HEAD, 1개)\n\n• 6077339 맥 0.1.60: 서버 목록 화면을 0.1.58 꼴로 되돌림 — 0.1.59 테이블형(154f001) 화면 변경 취소(대표님 11-28 \"빈마운트 디자인 … 돌려놔줘\") (파일 7)",
+ "notes": "바뀐 것\n• 창 맨 위의 로고를 다른 BEAN 앱과 같은 모양으로 맞췄습니다.\n\n고친 것\n• 화면 배율을 125 · 150 · 175% 로 쓸 때 칸 사이 가는 선과 테두리가 두 줄로 흐리게 번지던 것을 또렷한 한 줄로 고쳤습니다.",
  "channel": "stable",
  "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=986135",
  "exe_size": 10895760,
