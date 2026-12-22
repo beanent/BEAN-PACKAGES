@@ -3,7 +3,7 @@
  "app": "voice",
  "version": "0.4.151",
  "date": "2026.12.14",
- "notes": "달라진 것\n• 발성 기관의 실사 보기에서 성대 점막과 가성대를 구분하고, 후두 옆에서 갑상연골이 기울 때 근육이 움직이는 모습을 볼 수 있어요.",
+ "notes": "바뀐 것\n• 발성 기관의 실사 보기에서 성대 점막과 가성대를 구분하고, 후두 옆에서 갑상연골이 기울 때 근육이 움직이는 모습을 볼 수 있어요.",
  "channel": "stable",
  "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=998364",
  "pkg_size": 57477747,
