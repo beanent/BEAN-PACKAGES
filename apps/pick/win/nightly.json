@@ -11,5 +11,6 @@
  "exe_mirrors": [
   "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-win-v0.2.145/BEAN-PICK-WIN-v0.2.145.exe"
  ],
+ "notes_url": "https://beanent.com/bean_pick_news/1014907",
  "mirror_of": "procBappsCheck"
 }
