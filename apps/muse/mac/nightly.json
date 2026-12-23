@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "muse",
- "version": "1.1.284",
+ "version": "1.1.285",
  "date": "2026.12.23",
- "notes": "새 기능\n• 리전을 여러 개 고른 채 에디터를 열면 고른 리전의 내용이 한 창에 모두 나옵니다. 오디오와 미디, 서로 다른 트랙의 리전도 함께 볼 수 있습니다.\n• 미디 에디터에서 노트를 누르고 있으면 건반을 누른 것처럼 소리가 납니다. 선택한 트랙의 인풋 모니터링이 켜져 있을 때 납니다.\n• AI 어시스턴트가 다른 회사 플러그인도 다룹니다. 125개 제조사의 834개 제품 정보를 참고해 설치된 플러그인을 고르고, 프리셋을 불러오고 값을 바꿉니다. 플러그인이 허용하지 않아 할 수 없는 일은 대화에서 알려 줍니다.\n• AI 어시스턴트가 스트링, 드럼, 기타, 신디사이저 같은 악기의 미디 연주와 편집, 믹싱 노하우 145개 주제를 참고합니다.\n• AI 어시스턴트가 481개 가상악기 제품의 모듈레이션, 익스프레션, 키 스위치 정보를 참고합니다.\n\n바뀐 것\n• BEAN Algorhythm의 화면을 새로 만들었습니다. Synth · Matrix · Effects · Sequence · Setup 다섯 탭으로 나누고, 매크로와 모듈레이션 소스는 어느 탭에서나 보입니다.\n• BEAN Algorhythm에서 MIDI 컨트롤러에 연결된 값에 작은 세모가 표시됩니다.\n• BEAN Algorhythm에서 읽을 수 없는 샘플 · 웨이브테이블 · 튜닝 파일을 고르면 파일 이름과 함께 알려 줍니다.\n• BEAN Algorhythm의 기존 프리셋과 프로젝트는 그대로 열리고 소리도 같습니다.\n• BEAN Algorhythm의 새 화면과 고친 기능을 쓰려면 앱을 업데이트한 뒤 확장 패키지에서 BEAN Algorhythm도 업데이트해 주세요.\n\n고친 것\n• AI가 한국 발라드의 피아노 반주를 더 여리게 연주하고, 현악이 이어지는 구간에서 공통음을 살립니다. 멜로디와 베이스에 맞춰 코드의 텐션과 전위를 고르고, 볼륨이 갑자기 바뀌는 구간을 줄였습니다.\n• 일부 미디 노트가 두 번 시작하거나 끝나지 않던 문제를 고쳤습니다.\n• AI 어시스턴트의 질문지에서 '전체 추천대로'를 누르면 직접 고른 답까지 추천으로 바뀌던 문제를 고쳤습니다. 이제 고른 답은 그대로 두고 나머지만 추천으로 채웁니다.\n• 없는 플러그인을 알리는 창을 띄운 채 프로젝트를 닫으면, 그 창이 화면에 남고 [닫기]를 눌러도 사라지지 않던 문제를 고쳤습니다.\n• 음정 보정 매뉴얼의 도구 줄 설명을 지금 화면에 맞게 고쳤습니다.\n• BEAN Algorhythm의 이펙트에서 컴프레서처럼 소리를 누르는 효과를 쓸 때, 소리가 얼마나 줄었는지 표시되지 않던 문제를 고쳤습니다.\n• BEAN Algorhythm의 OSC 1에 OSC 3의 변조를 받는 것처럼 잘못 나오던 문제를 고쳤습니다. 소리는 그대로입니다.",
+ "notes": "고친 것\n• AI 작업이 필요하지 않은 파일이나 명령에 접근할 수 있던 문제를 고쳤습니다.\n• AI 작업 기능에서 모델을 따로 고르지 않으면 Codex의 기본 모델을 씁니다. AI 어시스턴트 대화는 그대로입니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1015529",
- "pkg_size": 74661332,
- "pkg_sha256": "c500151470b0f716d49147bede1497d07bd8bc925f848197f038c926ac116d5f",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1015799",
+ "pkg_size": 74667889,
+ "pkg_sha256": "c884ec3ee1e644ed0de01ac80fdceb671607cda94569048ea2a3d640af2e759c",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.284/BEAN-MUSE-MAC-v1.1.284.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.285/BEAN-MUSE-MAC-v1.1.285.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
