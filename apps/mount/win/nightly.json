@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "mount",
- "version": "0.1.62",
- "date": "2026.12.22",
- "notes": "0.1.62 (2026-12-21)\n\n고친 것\n• SFTP 드라이브가 멈추면 스스로 알아채고 저장된 정보로 같은 글자에 다시 붙입니다. 명령줄 --status 로 드라이브별 응답 시간을, --reconnect 로 다시 연결을 할 수 있습니다.",
+ "version": "0.1.66",
+ "date": "2026.12.26",
+ "notes": "바뀐 것\n• SFTP 드라이브의 연결 방식이 새로워졌습니다. 저장된 서버 설정은 그대로입니다.\n• 파일을 저장하면 이 PC에 먼저 담고, 파일을 닫은 뒤 5초쯤 지나 서버로 올립니다. 다 올라갈 때까지 목록에 '올리는 중'과 남은 파일 수가 보입니다. 중간에 끊기거나 앱이 꺼지면 다시 연결한 뒤 이어서 올립니다.\n• 올리는 중에 앱을 끄려 하면 다 올린 뒤 끌지 물어봅니다. 올리기에 실패하면 목록과 알림으로 알려 주고 계속 다시 시도합니다.\n• 연결이 끊기거나 멈추면 다시 연결될 때까지 간격을 늘려 계속 시도합니다. 전에는 몇 번 해 보고 그만두었습니다.\n• 서버의 호스트 키를 처음 연결할 때 저장하고, 키가 달라지면 연결하지 않고 물어봅니다.\n• 새 방식으로 연결할 수 없으면 예전 방식으로 연결하고, 목록에 '예전 방식으로 연결됨'이라고 보여 줍니다. 서버를 고르면 까닭과 '다시 시도' 버튼이 나옵니다.\n• 파일 이름을 바꾸지 못했거나 서버에 덜 올라간 파일이 있으면 알림으로 알려 줍니다.\n\n고친 것\n• 파일 여러 개를 한꺼번에 쓰면 SFTP 드라이브가 가끔 멈추던 문제를 고쳤습니다.\n• SFTP 드라이브에 파일을 많이 쓰는 동안 응답이 늦어지면 멈춘 것으로 잘못 알고 연결을 끊던 문제를 고쳤습니다.\n• 멈춘 SFTP 드라이브를 앱이 끊지 못해 윈도우를 다시 시작해야 했던 문제를 고쳤습니다. 이제 멈춘 연결을 정리하고 같은 드라이브 문자로 다시 연결합니다.\n• 다른 컴퓨터가 방금 바꾼 파일을 열면 끝부분이 잘리거나 읽기에 실패하던 문제를 고쳤습니다.\n• 일부 프로그램에서 파일을 저장하면 서버의 파일이 0바이트가 되거나 옛 내용으로 남던 문제를 고쳤습니다.",
  "channel": "nightly",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1015068",
- "exe_size": 10936584,
- "exe_sha256": "580ab0679b4cbbf9ccbf38c7bb77ccfaa22cda19adb39ebe8cad4d9dab2d1cd2",
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1017008",
+ "exe_size": 31075064,
+ "exe_sha256": "7592b61e521c00e0acc8d429001228e91327b93722f44c23b12efed5e0df692c",
  "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/mount-win-v0.1.62/BEAN-MOUNT-WIN-v0.1.62.exe"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/mount-win-v0.1.66/BEAN-MOUNT-WIN-v0.1.66.exe"
  ],
  "mirror_of": "procBappsCheck"
 }
