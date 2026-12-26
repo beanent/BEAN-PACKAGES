@@ -1,15 +1,15 @@
 {
  "error": 0,
  "app": "player",
- "version": "0.1.46",
- "date": "2026.12.20",
- "notes": "고친 것\n• 다른 앱과 함께 산 묶음 라이선스(올팩 · 마스터)가 이 앱에 바로 적용되지 않던 것을 고쳤어요. 빈라이선스에 로그인되어 있으면 앱을 켤 때 이 앱 라이선스를 알아서 받아 와요.",
+ "version": "0.1.47",
+ "date": "2026.12.27",
+ "notes": "고친 것\n• 보관함의 한글 제목, 아티스트, 앨범이 깨져 보이던 문제를 고쳤어요. 이미 깨진 곡도 새 버전을 켜면 저절로 바로잡혀요.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1009439",
- "pkg_size": 31965333,
- "pkg_sha256": "0240f4af22d21139b9cb94053f16cf622db91e4308d225961b07152825de887a",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1019286",
+ "pkg_size": 32019450,
+ "pkg_sha256": "2a62259164f0fbf35b5800e43421b273466b3b60eb7976894452b3667ec195cf",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/player-mac-v0.1.46/BEAN-PLAYER-MAC-v0.1.46.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/player-mac-v0.1.47/BEAN-PLAYER-MAC-v0.1.47.pkg"
  ],
  "mirror_of": "procBappsCheck"
 }
