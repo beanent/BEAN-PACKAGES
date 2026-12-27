@@ -11,5 +11,6 @@
  "exe_mirrors": [
   "https://github.com/beanent/BEAN-PACKAGES/releases/download/voice-win-v0.4.154/BEAN-VOICE-WIN-v0.4.154.exe"
  ],
+ "notes_url": "https://beanent.com/bean_voice_news/1020254",
  "mirror_of": "procBappsCheck"
 }
