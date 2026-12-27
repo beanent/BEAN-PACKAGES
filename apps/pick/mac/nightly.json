@@ -1,16 +1,15 @@
 {
  "error": 0,
  "app": "pick",
- "version": "0.2.154",
- "date": "2026.12.27",
- "notes": "고친 것\n• AI 어시스턴트가 할 일이 남았는데 \"계속할까요?\"를 되풀이하면 그 물음이 답에 그대로 보이던 문제를 고쳤습니다. 일이 진행되는 동안은 이어서 하고, 더 진행되지 않으면 한 일과 아직 하지 않은 것을 알려 줍니다.\n• AI 어시스턴트가 한 번에 아주 많은 일을 하다가 아무 답 없이 끝날 수 있던 문제를 고쳤습니다. 이때도 한 일과 아직 하지 않은 것을 알려 줍니다.\n• AI 어시스턴트 대화창을 줄이거나 오류 안내가 뜬 뒤에 새 답을 따라 내려가지 않던 문제를 고쳤습니다. 위쪽을 읽다가 글을 보내도 보낸 글과 답이 보입니다.",
+ "version": "0.2.155",
+ "date": "2026.12.28",
+ "notes": "고친 것\n• AI 어시스턴트의 답에 터미널 명령이 보통 문장처럼 섞여 보일 수 있던 문제를 고쳤습니다. 명령을 보여 달라고 부탁하면 그대로 보여 줍니다.\n• 멀쩡한 영상에도 \"장면을 못 풉니다(코덱)\" 안내가 붙어 남을 수 있던 문제를 고쳤습니다. 장면이 나오면 안내가 사라지고, 정말 열지 못하는 영상에만 남습니다.\n• 열지 못하는 영상을 고르면 미리보기에 앞서 보던 영상의 장면이 남던 문제를 고쳤습니다.\n• AI 어시스턴트가 인터넷에서 찾은 자료에서 걸러야 할 사진과 영상이 일부 남던 문제를 고쳤습니다. 제목과 꼬리표를 보고 가려내므로 그래도 일부는 남을 수 있습니다.\n• 얼굴 보정에서 입술 색을 넣으면 아랫입술 한쪽 끝이 파인 것처럼 칠해질 수 있던 문제를 고쳤습니다.",
  "channel": "nightly",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1020221",
- "pkg_size": 148871716,
- "pkg_sha256": "5956ab4a9fcd4f06e9d9f151a42293909e4158d29af5f83b808ddb6fb67fd37e",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1020551",
+ "pkg_size": 148879857,
+ "pkg_sha256": "83b39e0aace74fc1de70ce95455afaf38f0d56289af01d2489c9f8e4937290a1",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-mac-v0.2.154/BEAN-PICK-MAC-v0.2.154.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/pick-mac-v0.2.155/BEAN-PICK-MAC-v0.2.155.pkg"
  ],
- "notes_url": "https://beanent.com/bean_pick_news/1020222",
  "mirror_of": "procBappsCheck"
 }
