@@ -11,5 +11,6 @@
  "pkg_mirrors": [
   "https://github.com/beanent/BEAN-PACKAGES/releases/download/muse-mac-v1.1.288/BEAN-MUSE-MAC-v1.1.288.pkg"
  ],
+ "notes_url": "https://beanent.com/bean_muse_news/1020247",
  "mirror_of": "procBappsCheck"
 }
