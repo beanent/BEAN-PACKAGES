@@ -11,5 +11,6 @@
  "pkg_mirrors": [
   "https://github.com/beanent/BEAN-PACKAGES/releases/download/voice-mac-v0.4.154/BEAN-VOICE-MAC-v0.4.154.pkg"
  ],
+ "notes_url": "https://beanent.com/bean_voice_news/1020413",
  "mirror_of": "procBappsCheck"
 }

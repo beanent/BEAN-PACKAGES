@@ -1,15 +1,16 @@
 {
  "error": 0,
  "app": "voice",
- "version": "0.4.151",
- "date": "2026.12.14",
- "notes": "바뀐 것\n• 발성 기관의 실사 보기에서 성대 점막과 가성대를 구분하고, 후두 옆에서 갑상연골이 기울 때 근육이 움직이는 모습을 볼 수 있어요.",
+ "version": "0.4.154",
+ "date": "2026.12.27",
+ "notes": "새로 생긴 것\n• 설정 › AI 연동에서 연결할 곳을 여덟 가지 가운데 고를 수 있어요. API 키로 쓰는 곳 네 가지, 이 맥에 설치한 AI 프로그램 세 가지, 이 맥이나 같은 네트워크에서 돌리는 AI 한 가지예요.\n• 이 맥에 설치한 AI 프로그램을 고르면 모델 칸에서 그 프로그램이 주는 모델 목록 가운데 고를 수 있어요.\n• 이 맥에 설치한 AI 프로그램에 로그인되어 있으면 '다른 계정으로 로그인'으로 계정을 바꿀 수 있어요. 지금 로그인이 먼저 지워지는 경우에는 바꾸기 전에 알려 드려요.\n• 실사 보기에서 그림 위 이름표를 눌러 부위를 고를 수 있고, 그림이 더 크게 보여요.\n\n바뀐 것\n• 발성 기관의 성대 위 실사에서 성대와 둘레 점막이 한 덩어리로 함께 당겨지고 모여요.\n• 힘을 주지 않으면 성대가 숨 쉴 때처럼 벌어져 있고, 모으는 근육과 TA 힘을 올리면 닫혀요.\n• CT 힘을 올리면 성대가 길고 얇아지고, TA 힘을 올리면 짧고 두꺼워지는 모습이 더 뚜렷해요.\n• 성대 위 실사가 실제 후두경으로 본 모습에 더 가까워졌어요.\n• 다른 실사 보기에서도 점막과 근육이 끊기지 않고 자연스럽게 휘고, 연골은 모양을 유지한 채 기울어요.\n• 설정 › AI 연동에 넣은 API 키와 로그인은 설정 파일이 아니라 이 맥의 보안 저장소에 보관돼요. 쓰던 키와 로그인은 앱을 처음 켤 때 옮겨지고, 다시 넣지 않아도 돼요.\n• 맥이 권한을 새로 물을 수 있어요. AI 프로그램에 로그인하는 창을 열 때는 터미널을 여는 권한을, 같은 네트워크에서 돌리는 AI에 연결할 때는 로컬 네트워크 권한을 물어요. 이 기능을 쓰지 않으면 묻지 않아요.\n\n고친 것\n• 다른 앱과 함께 산 묶음 라이선스(올팩 · 마스터)가 이 앱에 바로 적용되지 않던 것을 고쳤어요. 빈라이선스에 로그인되어 있으면 앱을 켤 때 이 앱 라이선스를 알아서 받아 와요.\n• 사용법에 호흡량과 후두 높이 설명을 넣고, 코치 별명과 말투를 고르는 곳을 바로잡았어요.",
  "channel": "stable",
- "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=998364",
- "pkg_size": 57477747,
- "pkg_sha256": "95d729af6d1c237eff0e5edb143e849890135cb936204e86184a37530c6469f4",
+ "pkg_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1020412",
+ "pkg_size": 54751177,
+ "pkg_sha256": "c3949efd73b01534309748f3b972b51d178c466ba3ab49e60b873b56e6074732",
  "pkg_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/voice-mac-v0.4.151/BEAN-VOICE-MAC-v0.4.151.pkg"
+  "https://github.com/beanent/BEAN-PACKAGES/releases/download/voice-mac-v0.4.154/BEAN-VOICE-MAC-v0.4.154.pkg"
  ],
+ "notes_url": "https://beanent.com/bean_voice_news/1020413",
  "mirror_of": "procBappsCheck"
 }
