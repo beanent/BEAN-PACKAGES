@@ -1,15 +1,12 @@
 {
  "error": 0,
  "app": "talk",
- "version": "0.1.211",
- "date": "2026.12.26",
- "notes": "고친 것\n• ASIO를 쓰지 않거나 컴퓨터에 내장된 사운드카드를 쓸 때 소리가 끊기고 깨지던 문제를 줄였습니다. 소리가 끊기면 버퍼가 컴퓨터에 맞춰 자동으로 조절됩니다.\n• 빈톡이 갑자기 꺼지는 비정상 종료를 줄였습니다.",
+ "version": "0.1.212",
+ "date": "2027.01.02",
+ "notes": "새로 생긴 것\n• 채팅방에서 [차단 목록]을 펼치면 닉네임 옆에 차단한 날짜가 표시됩니다.\n• 차단 목록에서 페이지를 이동하고 한 페이지에 표시할 인원을 10명, 20명, 50명 중에서 선택할 수 있습니다.\n\n바뀐 것\n• 영어 화면에서 서버를 추가할 때 주소 입력칸에 보이는 안내 문구를 짧게 줄였습니다.\n• 설정 › 정보에서 앱에 쓰인 글꼴과 구성 요소를 확인하고 라이선스 전문을 펼쳐 볼 수 있습니다. 앱 소개도 선택한 언어로 표시됩니다.\n• 방 만들기, 회원가입 등의 창에서 닫기 버튼을 오른쪽 위로 옮기고 그림자를 없앴습니다.\n\n고친 것\n• 이전 버전을 쓰는 사람과 통화할 때와 안정 버전을 확인할 때 나오는 안내를 알기 쉽게 고쳤습니다.\n• 앱 언어를 한국어가 아닌 언어로 선택해도 회원가입 창의 입력칸 이름과 비밀번호 규칙이 한국어로 나오던 문제를 고쳤습니다.\n• 설정을 연 채 언어를 바꾸면 장치 목록 일부가 이전 언어로 남던 문제를 고쳤습니다.",
  "channel": "nightly",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1017003",
- "exe_size": 14300560,
- "exe_sha256": "5adf1234762fb7116851bab9263885c0b48268390365ab16429d4ac6470093b1",
- "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/talk-win-v0.1.211/BEAN-TALK-WIN-v0.1.211.exe"
- ],
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1030496",
+ "exe_size": 14321136,
+ "exe_sha256": "56f8ceb9e68ee7eb01209d9423759e4f652a76b8c1ec6507f5af6713b2947b52",
  "mirror_of": "procBappsCheck"
 }
