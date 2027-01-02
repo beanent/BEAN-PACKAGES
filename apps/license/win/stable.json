@@ -1,15 +1,12 @@
 {
  "error": 0,
  "app": "license",
- "version": "1.0.6",
- "date": "2026.11.15",
- "notes": "고친 것\n• 화면 배율 125 % · 150 %에서 계정 카드의 [다시 확인] · [로그아웃] 단추 테두리 오른쪽 · 아래 변이 잘려 보이던 것을 고쳤어요. 이제 어느 배율에서도 단추 네 변이 한 줄로 또렷하게 보여요.",
+ "version": "1.0.7",
+ "date": "2027.01.02",
+ "notes": "새로 생긴 것\n• 앱 목록에서 페이지를 이동하고 한 페이지에 표시할 앱 수를 5개, 10개, 20개, 50개 또는 전체로 선택할 수 있어요. 고른 값은 앱을 껐다 켜도 기억해요.\n\n바뀐 것\n• 로그인하거나 라이선스를 다시 확인할 때 여러 앱의 인증 결과를 더 빠르게 받아 와요.\n• 같은 앱에 유효한 라이선스가 여러 개 있으면 가장 높은 등급의 기한을 보여 줘요. 같은 등급에 영구 라이선스가 있으면 ‘영구’로 표시해요.\n\n고친 것\n• 다른 앱에서 빈라이선스를 열면 목록이 갱신된 뒤에도 해당 앱이 있는 페이지로 이동해요.\n• 다크 모드에서 앱을 펼쳤을 때 만료 표시와 남은 기간을 더 쉽게 읽을 수 있게 글자색을 고쳤어요.",
  "channel": "stable",
- "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=947701",
- "exe_size": 10424896,
- "exe_sha256": "2eb40dd85962e97c1bac5335b72d8808a10ae3ef76e9d07766a1a46faae0e8f2",
- "exe_mirrors": [
-  "https://github.com/beanent/BEAN-PACKAGES/releases/download/license-v1.0.6/BEAN-LICENSE-WIN-v1.0.6.exe"
- ],
+ "exe_url": "https://beanent.com/index.php?act=procBappsDownload&asset_srl=1030555",
+ "exe_size": 10056312,
+ "exe_sha256": "6650842fb54e07db7788f0b07724f99601dd3b03391b04eaebaecd8811f87b90",
  "mirror_of": "procBappsCheck"
 }
